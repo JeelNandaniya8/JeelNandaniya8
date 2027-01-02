@@ -8,7 +8,7 @@
 
 ## Hi, I'm Jeel
 
-I'm a first-year B.Tech CSE (AI & ML) student at Silver Oak University in Ahmedabad. I like finding small, real problems and building something that actually fixes them. I learn most by shipping a working version, watching where it breaks and fixing that part.
+I'm a first-year CSE (AI & ML) student. I like finding small, real problems and building something that actually fixes them. I learn most by shipping a working version, watching where it breaks and fixing that part.
 
 Here's what I've been building.
 
@@ -56,8 +56,8 @@ A native Android app that finds likely photo matches on the phone itself and let
 ## On campus
 
 - **Webmaster**, IEEE SOU VTS SBC
-- **Member**, AWS Student Builder Group at Silver Oak University
-- **Member**, Google Developer Groups on Campus, Silver Oak University
+- **Member**, AWS Student Builder Group
+- **Member**, Google Developer Groups on Campus
 
 ## Tools I work with
 
